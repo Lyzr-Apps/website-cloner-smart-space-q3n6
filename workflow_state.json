@@ -1,0 +1,35 @@
+{
+  "agents": [
+    {
+      "agent_id": "699fd9aa14496ac78bf44785",
+      "agent_name": "Portfolio Assistant Agent",
+      "agent_type": "json",
+      "description": "Acts as Krish Soni's virtual representative, answering visitor questions about background, projects, skills, experience, and contact info by searching the portfolio knowledge base",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "699fd999f572c99c0ffb7592",
+      "rag_name": "krishsoniportfoliokbihrk",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema": {
+        "answer": "string",
+        "sources": ["string"]
+      }
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "699fd999f572c99c0ffb7592",
+      "rag_name": "krishsoniportfoliokbihrk",
+      "display_name": "krish_soni_portfolio_kb",
+      "description": "Knowledge base containing Krish Soni's portfolio website content including about, projects, skills, experience, and contact information",
+      "crawled_url": "https://krishsoni.co",
+      "crawl_status": "started"
+    }
+  ],
+  "schedules": []
+}

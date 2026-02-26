@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Visitor Question",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "portfolio_agent",
+      "type": "Agent",
+      "label": "Portfolio Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Agent Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "portfolio_agent"
+    },
+    {
+      "source": "portfolio_agent",
+      "target": "output_node"
+    }
+  ]
+}

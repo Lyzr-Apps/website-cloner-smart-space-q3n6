@@ -1,0 +1,20 @@
+{
+  "agent_name": "Portfolio Assistant Agent",
+  "agent_id": "699fd9aa14496ac78bf44785",
+  "description": "Acts as Krish Soni's virtual representative, answering visitor questions about background, projects, skills, experience, and contact info by searching the portfolio knowledge base",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "sources": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "The agent's response to the visitor's question",
+    "sources": [
+      "sample string"
+    ]
+  }
+}
